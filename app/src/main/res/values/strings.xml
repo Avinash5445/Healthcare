@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HEALTHCARE</string>
+    <string name="stay_at_home">Stay at home!</string>
+    <string name="video_consult_desc">Book an instant online video consultation with certified specialists.</string>
+    <string name="meet_online">Meet online</string>
+    <string name="our_services">Our Services</string>
+    <string name="next_appointments">Next Appointments</string>
+    <string name="see_more">See all</string>
+    <string name="search_doctor_hint">Search doctor or specialty...</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="promo_hint">Enter promo code (try SAVE20)</string>
+</resources>

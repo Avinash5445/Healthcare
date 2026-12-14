@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/et_edit_name"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="Full Name"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="14dp"
+        android:textColor="@color/text_dark"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_edit_phone"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:paddingHorizontal="14dp"
+        android:textColor="@color/text_dark"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_edit_location"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_input_field"
+        android:hint="City / Location"
+        android:inputType="text"
+        android:paddingHorizontal="14dp"
+        android:textColor="@color/text_dark"
+        android:textSize="14sp" />
+
+</LinearLayout>
